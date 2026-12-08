@@ -10,7 +10,8 @@
       <br><br>
       <br> 𓈒ֵ۫
       | that's why i am gonna win the world cup 4 times, and become one of humanitys legends.
-      　　　　　　⠀۪　⚞ 𓈒ֵ۫魔法𓈒ֺּׅ  ᩰ ⠀۪ 
+      <br>　　　　　　
+      ⠀۪　⚞ 𓈒ֵ۫魔法𓈒ֺּׅ  ᩰ ⠀۪ 
       <br><br>
       | Aptitude is destiny; live your destiny then life will shine.
     </td>
