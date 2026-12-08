@@ -8,7 +8,7 @@
       <br><br>
       | <b>cleave</b> &nbsp;&nbsp; . <b>he/him</b> &nbsp;&nbsp; . <b>Biologically male.</b>
       <br><br>
-      <br> 𓈒ֵ۫
+      <br> 𓈒ֵ۫  
       | that's why i am gonna win the world cup 4 times, and become one of humanitys legends.
       <br>　　　　　　
       ⠀۪　⚞ 𓈒ֵ۫魔法𓈒ֺּׅ  ᩰ ⠀۪ 
