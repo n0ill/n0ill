@@ -15,7 +15,7 @@
       <br><br>
       | Aptitude is destiny; live your destiny then life will shine.
   </tr>
-  <img src="https://preview.redd.it/the-best-quote-from-every-blue-lock-character-day-29-vivian-v0-j7ncynq857kh1.png?width=899&format=png&auto=webp&s=dcee15b1943b4624812699aa3419ae0184edc748" width="300">
+  <img src="https://64.media.tumblr.com/37b6be6818d66fb90ac6f67b096bccdd/5cf9f03013521b6f-cb/s1280x1920/e48e389590a051a4e6f9a4cc510e54fa2ccfcac0.pnj" width="300">
     </td>
 </table>
       <img src="https://64.media.tumblr.com/795589b9cd43d397a25d6e1f16cc938d/a9a9e2b969c92397-11/s2048x3072/f492033972fedacf9edf9b727fadc64cf5e7a88b.pnj" width="1000">
