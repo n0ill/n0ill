@@ -14,4 +14,4 @@
     </td>
   </tr>
 </table>
-      <img src="https://64.media.tumblr.com/0579f7504c3f0c767036bcd8511e905c/79a3837cf099e0d9-a9/s2048x3072/9791e659f44057dbbb34769f0a6a678d3be1908c.pnj" width="800">
+      <img src="https://64.media.tumblr.com/0579f7504c3f0c767036bcd8511e905c/79a3837cf099e0d9-a9/s2048x3072/9791e659f44057dbbb34769f0a6a678d3be1908c.pnj" width="1000">
