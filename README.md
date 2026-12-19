@@ -6,14 +6,14 @@
     <td valign="top">
       $\color{#7a3b7a}{\text{Remember\ others\ aren't\ laughing\ at\ you\ ..}}$ $\color{#4c8f29}{\text{!}}$ $\color{#4c8f29}{\text{ their\ just\ Laughing with you.}}$
       <br><br>
-      | <b>cleave</b> &nbsp;&nbsp; . <b>he/him</b> &nbsp;&nbsp; . <b>Biologically male.</b>
+      | <b>cleave</b> &nbsp;&nbsp; . <b>he/him</b> &nbsp;&nbsp; . <b>Biologically male</b>
       <br><br>
       <br> 𓈒ֵ۫  
-      | that's why i am gonna win the world cup 4 times, and become one of humanitys legends.
+      | this will be remembered as my best act yet!
       <br>　　　　　　
       ⠀۪　⚞ 𓈒ֵ۫魔法𓈒ֺּׅ  ᩰ ⠀۪ 
       <br><br>
-      | Aptitude is destiny; live your destiny then life will shine.
+      | Ok! Ok! What do you call a pumpkin that tells jokes? A pun-kin.. Heh... I still got it, sorta...
   </tr>
   <img src="https://64.media.tumblr.com/eed039388dbd27d4a6047ff0e7beffde/7eadd5ae0a559109-53/s1280x1920/1da4fcebb9c877dcfba73cfaf2a7c01b24d9d187.pnj" width="1000">
     </td>
