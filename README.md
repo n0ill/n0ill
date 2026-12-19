@@ -4,7 +4,7 @@
       <img src="https://i.pinimg.com/1200x/c2/73/a4/c273a47f8a08f1cce8ec364f402d4bcd.jpg" width="400">
     </td>
     <td valign="top">
-      $\color{#808080}{\text{At\ The\ End\ Of\ The\ Day\ ..}}$ $\color{#E0E0E0}{\text{The\ talent and talentless.}}$ $\color{#E0E0E0}{\text{ Can\ Never\ understand each other.}}$
+      $\color{#7a3b7a}{\text{At\ The\ End\ Of\ The\ Day\ ..}}$ $\color{#4c8f29}{\text{The\ talent and talentless.}}$ $\color{#636552}{\text{ Can\ Never\ understand each other.}}$
       <br><br>
       | <b>cleave</b> &nbsp;&nbsp; . <b>he/him</b> &nbsp;&nbsp; . <b>Biologically male.</b>
       <br><br>
