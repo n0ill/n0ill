@@ -15,7 +15,7 @@
       <br><br>
       | Aptitude is destiny; live your destiny then life will shine.
   </tr>
-  <img src="https://64.media.tumblr.com/f09c6bbe772226e105e76e54a4febf7b/5ff62e33cc7e9b15-99/s400x600/e65d37833daf20e9d244b9963ecc0f3af7db9105.pnj" width="1000">
+  <img src="https://64.media.tumblr.com/eed039388dbd27d4a6047ff0e7beffde/7eadd5ae0a559109-53/s1280x1920/1da4fcebb9c877dcfba73cfaf2a7c01b24d9d187.pnj" width="1000">
     </td>
 </table>
-      <img src="https://64.media.tumblr.com/ddc39533eba7128b8af6a0af1a42b70f/5ff62e33cc7e9b15-5f/s400x600/729281910d0e510b9d4911877886a7def184cbd2.pnj" width="1000">
+      <img src="https://64.media.tumblr.com/879c9b4ad5e7b121a0788be2cb37259f/7eadd5ae0a559109-35/s1280x1920/00e98591082c530d3a5abd73b232170df6517f1f.pnj" width="1000">
