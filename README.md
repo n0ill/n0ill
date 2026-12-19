@@ -6,7 +6,7 @@
     <td valign="top">
       $\color{#7a3b7a}{\text{Remember\ others\ aren't\ laughing\ at\ you\ ..}}$ $\color{#4c8f29}{\text{!}}$ $\color{#4c8f29}{\text{ theyre\ just\ Laughing with you.}}$
       <br><br>
-      | <b>cleave</b> &nbsp;&nbsp; . <b>he/him</b> &nbsp;&nbsp; . <b>Biologically male</b>
+      | <b>cleave</b> &nbsp;&nbsp; . <b>Pony town!!</b> &nbsp;&nbsp; . <b>Biologically male</b>
       <br><br>
       <br> 𓈒ֵ۫  
       | this will be remembered as my best act yet!
